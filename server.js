@@ -14,6 +14,11 @@ app.get('/login/:userId', (req, res) => {
   res.send('logged in as ' + req.params.userId);
 });
 
+app.get('/login/:userName', (req, res) => {
+  req.session.userId = req.params.userId;
+  res.send('logged in as ' + req.params.userId);
+});
+
 app.get('/account/:id', (req, res) => {
   if (!req.session.userId) return res.status(401).send('login required');
   const account = accounts[req.params.id];
