@@ -21,6 +21,6 @@ jobs:
         with:
           args: >
             -Dsonar.projectKey=rand-test-repos_idor-demo-minimal
-            -Dsonar.projectName=dor-demo-minimal
+            -Dsonar.projectName=idor-demo-minimal
             -Dsonar.qualitygate.wait=true
             -Dsonar.qualitygate.timeout=300
